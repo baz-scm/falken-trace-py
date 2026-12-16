@@ -1,6 +1,6 @@
 [project]
 name = "falken-trace"
-version = "0.3.0"
+version = "0.3.1"
 description = "Enhances traces with code metadata"
 authors = [
     { name = "Baz", email = "info@baz.co" }

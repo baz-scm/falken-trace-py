@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/baz-scm/falken-trace-py/compare/v0.3.0...v0.3.1) (2026-12-16)
+
+
+### 🐛 Bug Fixes
+
+* **utils:** require directory boundary in normalize_path prefix strip ([#102](https://github.com/baz-scm/falken-trace-py/issues/102)) ([35e3b28](https://github.com/baz-scm/falken-trace-py/commit/35e3b28182f768592e9a9cd3772600b1e808daa4))
+
 ## [0.3.0](https://github.com/baz-scm/falken-trace-py/compare/v0.2.2...v0.3.0) (2025-12-05)
 
 

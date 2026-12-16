@@ -25,7 +25,11 @@ def get_outer_frames(frame: FrameType | None, max_frames: int = 5) -> Iterator[i
 
 
 def normalize_path(path: str, path_prefix: str) -> str:
-    return path.removeprefix(path_prefix).lstrip("/")
+    prefix = path_prefix.rstrip("/")
+    # only strip the prefix at a directory boundary, so "/app2/x.py" is not cut by "/app"
+    if path == prefix or path.startswith(f"{prefix}/"):
+        path = path[len(prefix) :]
+    return path.lstrip("/")
 
 
 def flatten_dict(data: dict[str, Any], parent_key: str = "") -> dict[str, str]:
